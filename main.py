@@ -38,7 +38,9 @@ class ItemEnterEventListener(EventListener):
         data = event.get_data()
         timeNow = datetime.now() + timedelta(days=7)
         dateString = timeNow.isoformat("T")+"Z"
-        conn = http.client.HTTPSConnection("***REMOVED***")
+
+        baseURL = extension.preferences['base']
+        conn = http.client.HTTPSConnection(baseURL)
 
         payload = "{\"data\":{\"originalUrl\":\"" + data + "\",\"userId\":\"" + extension.preferences['userId'] + "\",\"expiresAt\":\"" + dateString + "\"}}"
 
@@ -56,7 +58,7 @@ class ItemEnterEventListener(EventListener):
         
         if (responseCode == 201):
             jsonData = json.loads(recdata)
-            finalURL = "https://***REMOVED***/" + jsonData['data']['shortcode']
+            finalURL = "https://" + baseURL + "/" + jsonData['data']['shortcode']
             return RenderResultListAction([ExtensionResultItem(icon='images/icon.png',
                                                             name=finalURL,
                                                             description="Press enter to copy to clipboard",

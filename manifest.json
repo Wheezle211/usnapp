@@ -16,6 +16,12 @@
       "default_value": "snap"
     },
     {
+        "id": "base",
+        "type": "text",
+        "name": "Base Domain",
+        "description": "Snapp Base Domain (no http/https)"
+    },
+    {
         "id": "token",
         "type": "text",
         "name": "API Token",
