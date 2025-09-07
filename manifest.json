@@ -1,0 +1,31 @@
+{
+  "required_api_version": "2",
+  "name": "uSnapp",
+  "description": "URL Shortener",
+  "developer_name": "Wheezle",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.1
+  },
+  "preferences": [
+    {
+      "id": "kw",
+      "type": "keyword",
+      "name": "Snapp",
+      "description": "Shorten URL using Snapp",
+      "default_value": "snap"
+    },
+    {
+        "id": "key",
+        "type": "text",
+        "name": "API Key",
+        "description": "Snapp API Key"
+    },
+    {
+        "id": "userId",
+        "type": "text",
+        "name": "user ID",
+        "description": "Snapp User ID"
+    }
+  ]
+}
