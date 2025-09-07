@@ -16,10 +16,10 @@
       "default_value": "snap"
     },
     {
-        "id": "key",
+        "id": "token",
         "type": "text",
-        "name": "API Key",
-        "description": "Snapp API Key"
+        "name": "API Token",
+        "description": "Snapp API Token"
     },
     {
         "id": "userId",

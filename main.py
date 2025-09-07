@@ -44,7 +44,7 @@ class ItemEnterEventListener(EventListener):
 
         headers = {
             'Content-Type': "application/json",
-            'Authorization': "Bearer " + extension.preferences['key']
+            'Authorization': "Bearer " + extension.preferences['token']
         }
 
         conn.request("POST", "/api/snapp/create", payload, headers)
